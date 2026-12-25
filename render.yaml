@@ -1,0 +1,12 @@
+# Render.com "Blueprint": New + > Blueprint > connect your GitHub repo > Apply
+services:
+  - type: web
+    name: data-analyst
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATAWISE_PASSWORD        # set this if the app is public and you want a login
+        sync: false
+      - key: DISABLE_DB_IMPORT        # keeps database import off on a public demo
+        value: "1"

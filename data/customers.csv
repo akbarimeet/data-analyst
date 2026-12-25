@@ -1,0 +1,641 @@
+customer_id,segment,city,region
+C1001,Consumer,Navsari,South Gujarat
+C1002,Consumer,Vadodara,Central Gujarat
+C1003,Corporate,Ahmedabad,North Gujarat
+C1004,Small Business,Surat,South Gujarat
+C1005,Small Business,Rajkot,Saurashtra
+C1006,Consumer,Surat,South Gujarat
+C1007,Consumer,Gandhinagar,North Gujarat
+C1008,Corporate,Rajkot,Saurashtra
+C1009,Corporate,Jamnagar,Saurashtra
+C1010,Corporate,Gandhinagar,North Gujarat
+C1011,Consumer,Surat,South Gujarat
+C1012,Small Business,Ahmedabad,North Gujarat
+C1013,Small Business,Vadodara,Central Gujarat
+C1014,Consumer,Vadodara,Central Gujarat
+C1015,Corporate,Anand,Central Gujarat
+C1016,Consumer,Ahmedabad,North Gujarat
+C1017,Consumer,Surat,South Gujarat
+C1018,Consumer,Vadodara,Central Gujarat
+C1019,Consumer,Anand,Central Gujarat
+C1020,Consumer,Rajkot,Saurashtra
+C1021,Small Business,Surat,South Gujarat
+C1022,Consumer,Surat,South Gujarat
+C1023,Consumer,Jamnagar,Saurashtra
+C1024,Small Business,Surat,South Gujarat
+C1025,Consumer,Surat,South Gujarat
+C1026,Consumer,Surat,South Gujarat
+C1027,Consumer,Ahmedabad,North Gujarat
+C1028,Consumer,Gandhinagar,North Gujarat
+C1029,Small Business,Rajkot,Saurashtra
+C1030,Consumer,Rajkot,Saurashtra
+C1031,Small Business,Rajkot,Saurashtra
+C1032,Consumer,Rajkot,Saurashtra
+C1033,Small Business,Vadodara,Central Gujarat
+C1034,Consumer,Ahmedabad,North Gujarat
+C1035,Consumer,Navsari,South Gujarat
+C1036,Small Business,Surat,South Gujarat
+C1037,Corporate,Rajkot,Saurashtra
+C1038,Consumer,Surat,South Gujarat
+C1039,Consumer,Rajkot,Saurashtra
+C1040,Corporate,Navsari,South Gujarat
+C1041,Consumer,Rajkot,Saurashtra
+C1042,Corporate,Ahmedabad,North Gujarat
+C1043,Small Business,Ahmedabad,North Gujarat
+C1044,Small Business,Rajkot,Saurashtra
+C1045,Consumer,Navsari,South Gujarat
+C1046,Corporate,Surat,South Gujarat
+C1047,Corporate,Ahmedabad,North Gujarat
+C1048,Consumer,Navsari,South Gujarat
+C1049,Consumer,Surat,South Gujarat
+C1050,Consumer,Navsari,South Gujarat
+C1051,Small Business,Ahmedabad,North Gujarat
+C1052,Consumer,Ahmedabad,North Gujarat
+C1053,Consumer,Ahmedabad,North Gujarat
+C1054,Corporate,Ahmedabad,North Gujarat
+C1055,Consumer,Surat,South Gujarat
+C1056,Consumer,Rajkot,Saurashtra
+C1057,Small Business,Ahmedabad,North Gujarat
+C1058,Consumer,Navsari,South Gujarat
+C1059,Consumer,Ahmedabad,North Gujarat
+C1060,Small Business,Ahmedabad,North Gujarat
+C1061,Consumer,Gandhinagar,North Gujarat
+C1062,Corporate,Ahmedabad,North Gujarat
+C1063,Consumer,Vadodara,Central Gujarat
+C1064,Consumer,Surat,South Gujarat
+C1065,Corporate,Gandhinagar,North Gujarat
+C1066,Consumer,Ahmedabad,North Gujarat
+C1067,Consumer,Ahmedabad,North Gujarat
+C1068,Consumer,Anand,Central Gujarat
+C1069,Small Business,Rajkot,Saurashtra
+C1070,Consumer,Rajkot,Saurashtra
+C1071,Corporate,Navsari,South Gujarat
+C1072,Corporate,Jamnagar,Saurashtra
+C1073,Consumer,Anand,Central Gujarat
+C1074,Consumer,Anand,Central Gujarat
+C1075,Consumer,Gandhinagar,North Gujarat
+C1076,Small Business,Surat,South Gujarat
+C1077,Consumer,Ahmedabad,North Gujarat
+C1078,Small Business,Ahmedabad,North Gujarat
+C1079,Consumer,Rajkot,Saurashtra
+C1080,Small Business,Ahmedabad,North Gujarat
+C1081,Corporate,Ahmedabad,North Gujarat
+C1082,Consumer,Rajkot,Saurashtra
+C1083,Consumer,Gandhinagar,North Gujarat
+C1084,Consumer,Anand,Central Gujarat
+C1085,Small Business,Surat,South Gujarat
+C1086,Consumer,Surat,South Gujarat
+C1087,Consumer,Gandhinagar,North Gujarat
+C1088,Consumer,Ahmedabad,North Gujarat
+C1089,Consumer,Jamnagar,Saurashtra
+C1090,Consumer,Vadodara,Central Gujarat
+C1091,Small Business,Ahmedabad,North Gujarat
+C1092,Consumer,Rajkot,Saurashtra
+C1093,Consumer,Gandhinagar,North Gujarat
+C1094,Consumer,Anand,Central Gujarat
+C1095,Corporate,Surat,South Gujarat
+C1096,Consumer,Ahmedabad,North Gujarat
+C1097,Corporate,Surat,South Gujarat
+C1098,Corporate,Rajkot,Saurashtra
+C1099,Small Business,Jamnagar,Saurashtra
+C1100,Consumer,Vadodara,Central Gujarat
+C1101,Consumer,Gandhinagar,North Gujarat
+C1102,Consumer,Rajkot,Saurashtra
+C1103,Small Business,Ahmedabad,North Gujarat
+C1104,Consumer,Ahmedabad,North Gujarat
+C1105,Small Business,Ahmedabad,North Gujarat
+C1106,Small Business,Ahmedabad,North Gujarat
+C1107,Consumer,Vadodara,Central Gujarat
+C1108,Consumer,Jamnagar,Saurashtra
+C1109,Small Business,Surat,South Gujarat
+C1110,Small Business,Rajkot,Saurashtra
+C1111,Small Business,Rajkot,Saurashtra
+C1112,Consumer,Ahmedabad,North Gujarat
+C1113,Corporate,Vadodara,Central Gujarat
+C1114,Small Business,Surat,South Gujarat
+C1115,Corporate,Jamnagar,Saurashtra
+C1116,Corporate,Vadodara,Central Gujarat
+C1117,Consumer,Navsari,South Gujarat
+C1118,Small Business,Rajkot,Saurashtra
+C1119,Small Business,Rajkot,Saurashtra
+C1120,Consumer,Jamnagar,Saurashtra
+C1121,Small Business,Jamnagar,Saurashtra
+C1122,Consumer,Rajkot,Saurashtra
+C1123,Consumer,Surat,South Gujarat
+C1124,Consumer,Ahmedabad,North Gujarat
+C1125,Small Business,Rajkot,Saurashtra
+C1126,Consumer,Ahmedabad,North Gujarat
+C1127,Consumer,Ahmedabad,North Gujarat
+C1128,Consumer,Rajkot,Saurashtra
+C1129,Consumer,Gandhinagar,North Gujarat
+C1130,Consumer,Ahmedabad,North Gujarat
+C1131,Consumer,Vadodara,Central Gujarat
+C1132,Small Business,Gandhinagar,North Gujarat
+C1133,Consumer,Vadodara,Central Gujarat
+C1134,Consumer,Navsari,South Gujarat
+C1135,Consumer,Gandhinagar,North Gujarat
+C1136,Consumer,Vadodara,Central Gujarat
+C1137,Consumer,Surat,South Gujarat
+C1138,Consumer,Rajkot,Saurashtra
+C1139,Consumer,Surat,South Gujarat
+C1140,Small Business,Navsari,South Gujarat
+C1141,Consumer,Vadodara,Central Gujarat
+C1142,Small Business,Vadodara,Central Gujarat
+C1143,Corporate,Navsari,South Gujarat
+C1144,Consumer,Surat,South Gujarat
+C1145,Consumer,Ahmedabad,North Gujarat
+C1146,Corporate,Ahmedabad,North Gujarat
+C1147,Consumer,Gandhinagar,North Gujarat
+C1148,Consumer,Gandhinagar,North Gujarat
+C1149,Small Business,Ahmedabad,North Gujarat
+C1150,Small Business,Anand,Central Gujarat
+C1151,Small Business,Surat,South Gujarat
+C1152,Small Business,Vadodara,Central Gujarat
+C1153,Consumer,Anand,Central Gujarat
+C1154,Corporate,Rajkot,Saurashtra
+C1155,Small Business,Ahmedabad,North Gujarat
+C1156,Corporate,Surat,South Gujarat
+C1157,Consumer,Navsari,South Gujarat
+C1158,Consumer,Rajkot,Saurashtra
+C1159,Small Business,Gandhinagar,North Gujarat
+C1160,Consumer,Ahmedabad,North Gujarat
+C1161,Consumer,Vadodara,Central Gujarat
+C1162,Consumer,Gandhinagar,North Gujarat
+C1163,Small Business,Gandhinagar,North Gujarat
+C1164,Consumer,Rajkot,Saurashtra
+C1165,Consumer,Vadodara,Central Gujarat
+C1166,Consumer,Ahmedabad,North Gujarat
+C1167,Consumer,Jamnagar,Saurashtra
+C1168,Consumer,Anand,Central Gujarat
+C1169,Consumer,Navsari,South Gujarat
+C1170,Small Business,Vadodara,Central Gujarat
+C1171,Consumer,Surat,South Gujarat
+C1172,Consumer,Ahmedabad,North Gujarat
+C1173,Consumer,Navsari,South Gujarat
+C1174,Small Business,Rajkot,Saurashtra
+C1175,Consumer,Rajkot,Saurashtra
+C1176,Corporate,Rajkot,Saurashtra
+C1177,Small Business,Surat,South Gujarat
+C1178,Consumer,Anand,Central Gujarat
+C1179,Small Business,Rajkot,Saurashtra
+C1180,Consumer,Rajkot,Saurashtra
+C1181,Consumer,Surat,South Gujarat
+C1182,Consumer,Rajkot,Saurashtra
+C1183,Corporate,Surat,South Gujarat
+C1184,Consumer,Jamnagar,Saurashtra
+C1185,Consumer,Navsari,South Gujarat
+C1186,Consumer,Ahmedabad,North Gujarat
+C1187,Consumer,Vadodara,Central Gujarat
+C1188,Corporate,Gandhinagar,North Gujarat
+C1189,Small Business,Surat,South Gujarat
+C1190,Corporate,Vadodara,Central Gujarat
+C1191,Small Business,Ahmedabad,North Gujarat
+C1192,Consumer,Surat,South Gujarat
+C1193,Consumer,Anand,Central Gujarat
+C1194,Corporate,Surat,South Gujarat
+C1195,Corporate,Ahmedabad,North Gujarat
+C1196,Consumer,Navsari,South Gujarat
+C1197,Consumer,Jamnagar,Saurashtra
+C1198,Consumer,Ahmedabad,North Gujarat
+C1199,Corporate,Ahmedabad,North Gujarat
+C1200,Corporate,Ahmedabad,North Gujarat
+C1201,Consumer,Jamnagar,Saurashtra
+C1202,Corporate,Ahmedabad,North Gujarat
+C1203,Small Business,Vadodara,Central Gujarat
+C1204,Corporate,Jamnagar,Saurashtra
+C1205,Small Business,Gandhinagar,North Gujarat
+C1206,Corporate,Vadodara,Central Gujarat
+C1207,Small Business,Ahmedabad,North Gujarat
+C1208,Small Business,Gandhinagar,North Gujarat
+C1209,Consumer,Vadodara,Central Gujarat
+C1210,Corporate,Rajkot,Saurashtra
+C1211,Small Business,Gandhinagar,North Gujarat
+C1212,Corporate,Surat,South Gujarat
+C1213,Consumer,Navsari,South Gujarat
+C1214,Corporate,Surat,South Gujarat
+C1215,Consumer,Jamnagar,Saurashtra
+C1216,Consumer,Gandhinagar,North Gujarat
+C1217,Small Business,Vadodara,Central Gujarat
+C1218,Corporate,Vadodara,Central Gujarat
+C1219,Small Business,Surat,South Gujarat
+C1220,Consumer,Surat,South Gujarat
+C1221,Consumer,Rajkot,Saurashtra
+C1222,Consumer,Jamnagar,Saurashtra
+C1223,Consumer,Anand,Central Gujarat
+C1224,Small Business,Ahmedabad,North Gujarat
+C1225,Consumer,Surat,South Gujarat
+C1226,Consumer,Rajkot,Saurashtra
+C1227,Small Business,Ahmedabad,North Gujarat
+C1228,Corporate,Surat,South Gujarat
+C1229,Consumer,Vadodara,Central Gujarat
+C1230,Corporate,Rajkot,Saurashtra
+C1231,Consumer,Ahmedabad,North Gujarat
+C1232,Small Business,Surat,South Gujarat
+C1233,Consumer,Ahmedabad,North Gujarat
+C1234,Corporate,Gandhinagar,North Gujarat
+C1235,Consumer,Surat,South Gujarat
+C1236,Consumer,Anand,Central Gujarat
+C1237,Consumer,Ahmedabad,North Gujarat
+C1238,Consumer,Ahmedabad,North Gujarat
+C1239,Small Business,Anand,Central Gujarat
+C1240,Small Business,Surat,South Gujarat
+C1241,Consumer,Ahmedabad,North Gujarat
+C1242,Small Business,Ahmedabad,North Gujarat
+C1243,Consumer,Ahmedabad,North Gujarat
+C1244,Consumer,Surat,South Gujarat
+C1245,Consumer,Vadodara,Central Gujarat
+C1246,Corporate,Vadodara,Central Gujarat
+C1247,Small Business,Vadodara,Central Gujarat
+C1248,Consumer,Rajkot,Saurashtra
+C1249,Consumer,Gandhinagar,North Gujarat
+C1250,Small Business,Ahmedabad,North Gujarat
+C1251,Small Business,Ahmedabad,North Gujarat
+C1252,Corporate,Ahmedabad,North Gujarat
+C1253,Consumer,Surat,South Gujarat
+C1254,Consumer,Ahmedabad,North Gujarat
+C1255,Consumer,Surat,South Gujarat
+C1256,Corporate,Ahmedabad,North Gujarat
+C1257,Small Business,Ahmedabad,North Gujarat
+C1258,Small Business,Surat,South Gujarat
+C1259,Corporate,Ahmedabad,North Gujarat
+C1260,Consumer,Surat,South Gujarat
+C1261,Consumer,Jamnagar,Saurashtra
+C1262,Small Business,Gandhinagar,North Gujarat
+C1263,Consumer,Anand,Central Gujarat
+C1264,Small Business,Surat,South Gujarat
+C1265,Consumer,Rajkot,Saurashtra
+C1266,Small Business,Vadodara,Central Gujarat
+C1267,Small Business,Rajkot,Saurashtra
+C1268,Consumer,Gandhinagar,North Gujarat
+C1269,Small Business,Gandhinagar,North Gujarat
+C1270,Small Business,Surat,South Gujarat
+C1271,Consumer,Gandhinagar,North Gujarat
+C1272,Small Business,Gandhinagar,North Gujarat
+C1273,Small Business,Ahmedabad,North Gujarat
+C1274,Consumer,Surat,South Gujarat
+C1275,Small Business,Vadodara,Central Gujarat
+C1276,Corporate,Jamnagar,Saurashtra
+C1277,Small Business,Vadodara,Central Gujarat
+C1278,Consumer,Navsari,South Gujarat
+C1279,Small Business,Ahmedabad,North Gujarat
+C1280,Corporate,Rajkot,Saurashtra
+C1281,Corporate,Anand,Central Gujarat
+C1282,Consumer,Gandhinagar,North Gujarat
+C1283,Consumer,Rajkot,Saurashtra
+C1284,Consumer,Surat,South Gujarat
+C1285,Small Business,Ahmedabad,North Gujarat
+C1286,Consumer,Ahmedabad,North Gujarat
+C1287,Corporate,Gandhinagar,North Gujarat
+C1288,Small Business,Ahmedabad,North Gujarat
+C1289,Corporate,Vadodara,Central Gujarat
+C1290,Small Business,Rajkot,Saurashtra
+C1291,Corporate,Vadodara,Central Gujarat
+C1292,Consumer,Navsari,South Gujarat
+C1293,Small Business,Navsari,South Gujarat
+C1294,Small Business,Surat,South Gujarat
+C1295,Small Business,Ahmedabad,North Gujarat
+C1296,Consumer,Jamnagar,Saurashtra
+C1297,Corporate,Jamnagar,Saurashtra
+C1298,Consumer,Surat,South Gujarat
+C1299,Small Business,Ahmedabad,North Gujarat
+C1300,Consumer,Surat,South Gujarat
+C1301,Consumer,Ahmedabad,North Gujarat
+C1302,Consumer,Vadodara,Central Gujarat
+C1303,Corporate,Surat,South Gujarat
+C1304,Consumer,Surat,South Gujarat
+C1305,Small Business,Navsari,South Gujarat
+C1306,Consumer,Vadodara,Central Gujarat
+C1307,Consumer,Surat,South Gujarat
+C1308,Consumer,Surat,South Gujarat
+C1309,Consumer,Surat,South Gujarat
+C1310,Consumer,Rajkot,Saurashtra
+C1311,Consumer,Vadodara,Central Gujarat
+C1312,Consumer,Navsari,South Gujarat
+C1313,Small Business,Ahmedabad,North Gujarat
+C1314,Small Business,Surat,South Gujarat
+C1315,Small Business,Gandhinagar,North Gujarat
+C1316,Small Business,Anand,Central Gujarat
+C1317,Consumer,Ahmedabad,North Gujarat
+C1318,Consumer,Vadodara,Central Gujarat
+C1319,Consumer,Ahmedabad,North Gujarat
+C1320,Consumer,Vadodara,Central Gujarat
+C1321,Consumer,Surat,South Gujarat
+C1322,Consumer,Surat,South Gujarat
+C1323,Consumer,Anand,Central Gujarat
+C1324,Small Business,Rajkot,Saurashtra
+C1325,Small Business,Gandhinagar,North Gujarat
+C1326,Small Business,Navsari,South Gujarat
+C1327,Consumer,Rajkot,Saurashtra
+C1328,Corporate,Rajkot,Saurashtra
+C1329,Corporate,Ahmedabad,North Gujarat
+C1330,Small Business,Ahmedabad,North Gujarat
+C1331,Corporate,Rajkot,Saurashtra
+C1332,Consumer,Ahmedabad,North Gujarat
+C1333,Corporate,Surat,South Gujarat
+C1334,Consumer,Gandhinagar,North Gujarat
+C1335,Consumer,Anand,Central Gujarat
+C1336,Consumer,Jamnagar,Saurashtra
+C1337,Consumer,Rajkot,Saurashtra
+C1338,Consumer,Surat,South Gujarat
+C1339,Consumer,Rajkot,Saurashtra
+C1340,Consumer,Ahmedabad,North Gujarat
+C1341,Small Business,Gandhinagar,North Gujarat
+C1342,Consumer,Ahmedabad,North Gujarat
+C1343,Consumer,Vadodara,Central Gujarat
+C1344,Small Business,Ahmedabad,North Gujarat
+C1345,Consumer,Vadodara,Central Gujarat
+C1346,Consumer,Vadodara,Central Gujarat
+C1347,Small Business,Rajkot,Saurashtra
+C1348,Consumer,Ahmedabad,North Gujarat
+C1349,Consumer,Navsari,South Gujarat
+C1350,Consumer,Rajkot,Saurashtra
+C1351,Consumer,Jamnagar,Saurashtra
+C1352,Consumer,Anand,Central Gujarat
+C1353,Consumer,Rajkot,Saurashtra
+C1354,Consumer,Rajkot,Saurashtra
+C1355,Consumer,Ahmedabad,North Gujarat
+C1356,Consumer,Vadodara,Central Gujarat
+C1357,Small Business,Gandhinagar,North Gujarat
+C1358,Consumer,Surat,South Gujarat
+C1359,Small Business,Rajkot,Saurashtra
+C1360,Corporate,Jamnagar,Saurashtra
+C1361,Small Business,Gandhinagar,North Gujarat
+C1362,Consumer,Ahmedabad,North Gujarat
+C1363,Consumer,Gandhinagar,North Gujarat
+C1364,Corporate,Rajkot,Saurashtra
+C1365,Small Business,Ahmedabad,North Gujarat
+C1366,Consumer,Surat,South Gujarat
+C1367,Corporate,Vadodara,Central Gujarat
+C1368,Consumer,Surat,South Gujarat
+C1369,Small Business,Vadodara,Central Gujarat
+C1370,Consumer,Surat,South Gujarat
+C1371,Small Business,Ahmedabad,North Gujarat
+C1372,Corporate,Gandhinagar,North Gujarat
+C1373,Small Business,Ahmedabad,North Gujarat
+C1374,Consumer,Ahmedabad,North Gujarat
+C1375,Small Business,Surat,South Gujarat
+C1376,Consumer,Jamnagar,Saurashtra
+C1377,Small Business,Ahmedabad,North Gujarat
+C1378,Consumer,Ahmedabad,North Gujarat
+C1379,Corporate,Ahmedabad,North Gujarat
+C1380,Consumer,Rajkot,Saurashtra
+C1381,Small Business,Anand,Central Gujarat
+C1382,Consumer,Vadodara,Central Gujarat
+C1383,Consumer,Ahmedabad,North Gujarat
+C1384,Corporate,Vadodara,Central Gujarat
+C1385,Consumer,Surat,South Gujarat
+C1386,Consumer,Surat,South Gujarat
+C1387,Consumer,Navsari,South Gujarat
+C1388,Consumer,Surat,South Gujarat
+C1389,Consumer,Rajkot,Saurashtra
+C1390,Consumer,Rajkot,Saurashtra
+C1391,Consumer,Rajkot,Saurashtra
+C1392,Small Business,Ahmedabad,North Gujarat
+C1393,Small Business,Gandhinagar,North Gujarat
+C1394,Consumer,Vadodara,Central Gujarat
+C1395,Consumer,Vadodara,Central Gujarat
+C1396,Consumer,Rajkot,Saurashtra
+C1397,Small Business,Surat,South Gujarat
+C1398,Consumer,Rajkot,Saurashtra
+C1399,Small Business,Surat,South Gujarat
+C1400,Corporate,Surat,South Gujarat
+C1401,Consumer,Surat,South Gujarat
+C1402,Corporate,Vadodara,Central Gujarat
+C1403,Consumer,Surat,South Gujarat
+C1404,Small Business,Vadodara,Central Gujarat
+C1405,Small Business,Surat,South Gujarat
+C1406,Consumer,Anand,Central Gujarat
+C1407,Corporate,Surat,South Gujarat
+C1408,Consumer,Ahmedabad,North Gujarat
+C1409,Consumer,Jamnagar,Saurashtra
+C1410,Small Business,Surat,South Gujarat
+C1411,Corporate,Surat,South Gujarat
+C1412,Consumer,Surat,South Gujarat
+C1413,Consumer,Ahmedabad,North Gujarat
+C1414,Small Business,Navsari,South Gujarat
+C1415,Consumer,Ahmedabad,North Gujarat
+C1416,Consumer,Anand,Central Gujarat
+C1417,Consumer,Vadodara,Central Gujarat
+C1418,Small Business,Ahmedabad,North Gujarat
+C1419,Consumer,Rajkot,Saurashtra
+C1420,Small Business,Navsari,South Gujarat
+C1421,Small Business,Gandhinagar,North Gujarat
+C1422,Corporate,Vadodara,Central Gujarat
+C1423,Consumer,Ahmedabad,North Gujarat
+C1424,Consumer,Rajkot,Saurashtra
+C1425,Corporate,Ahmedabad,North Gujarat
+C1426,Consumer,Navsari,South Gujarat
+C1427,Consumer,Vadodara,Central Gujarat
+C1428,Consumer,Ahmedabad,North Gujarat
+C1429,Corporate,Vadodara,Central Gujarat
+C1430,Small Business,Rajkot,Saurashtra
+C1431,Corporate,Ahmedabad,North Gujarat
+C1432,Consumer,Anand,Central Gujarat
+C1433,Small Business,Vadodara,Central Gujarat
+C1434,Consumer,Surat,South Gujarat
+C1435,Corporate,Ahmedabad,North Gujarat
+C1436,Consumer,Vadodara,Central Gujarat
+C1437,Small Business,Vadodara,Central Gujarat
+C1438,Small Business,Ahmedabad,North Gujarat
+C1439,Small Business,Navsari,South Gujarat
+C1440,Corporate,Jamnagar,Saurashtra
+C1441,Small Business,Surat,South Gujarat
+C1442,Consumer,Surat,South Gujarat
+C1443,Consumer,Gandhinagar,North Gujarat
+C1444,Consumer,Jamnagar,Saurashtra
+C1445,Small Business,Vadodara,Central Gujarat
+C1446,Small Business,Navsari,South Gujarat
+C1447,Consumer,Ahmedabad,North Gujarat
+C1448,Consumer,Rajkot,Saurashtra
+C1449,Consumer,Anand,Central Gujarat
+C1450,Consumer,Surat,South Gujarat
+C1451,Consumer,Vadodara,Central Gujarat
+C1452,Consumer,Rajkot,Saurashtra
+C1453,Small Business,Ahmedabad,North Gujarat
+C1454,Consumer,Rajkot,Saurashtra
+C1455,Consumer,Gandhinagar,North Gujarat
+C1456,Consumer,Vadodara,Central Gujarat
+C1457,Small Business,Ahmedabad,North Gujarat
+C1458,Corporate,Vadodara,Central Gujarat
+C1459,Small Business,Surat,South Gujarat
+C1460,Consumer,Navsari,South Gujarat
+C1461,Small Business,Ahmedabad,North Gujarat
+C1462,Consumer,Surat,South Gujarat
+C1463,Small Business,Gandhinagar,North Gujarat
+C1464,Consumer,Surat,South Gujarat
+C1465,Consumer,Vadodara,Central Gujarat
+C1466,Small Business,Vadodara,Central Gujarat
+C1467,Consumer,Navsari,South Gujarat
+C1468,Consumer,Surat,South Gujarat
+C1469,Consumer,Ahmedabad,North Gujarat
+C1470,Corporate,Rajkot,Saurashtra
+C1471,Consumer,Rajkot,Saurashtra
+C1472,Small Business,Surat,South Gujarat
+C1473,Consumer,Gandhinagar,North Gujarat
+C1474,Consumer,Vadodara,Central Gujarat
+C1475,Consumer,Surat,South Gujarat
+C1476,Consumer,Ahmedabad,North Gujarat
+C1477,Consumer,Surat,South Gujarat
+C1478,Consumer,Rajkot,Saurashtra
+C1479,Corporate,Rajkot,Saurashtra
+C1480,Small Business,Surat,South Gujarat
+C1481,Consumer,Surat,South Gujarat
+C1482,Small Business,Ahmedabad,North Gujarat
+C1483,Consumer,Vadodara,Central Gujarat
+C1484,Small Business,Ahmedabad,North Gujarat
+C1485,Small Business,Rajkot,Saurashtra
+C1486,Consumer,Rajkot,Saurashtra
+C1487,Corporate,Navsari,South Gujarat
+C1488,Corporate,Navsari,South Gujarat
+C1489,Consumer,Ahmedabad,North Gujarat
+C1490,Consumer,Ahmedabad,North Gujarat
+C1491,Consumer,Gandhinagar,North Gujarat
+C1492,Consumer,Surat,South Gujarat
+C1493,Consumer,Anand,Central Gujarat
+C1494,Consumer,Surat,South Gujarat
+C1495,Consumer,Rajkot,Saurashtra
+C1496,Consumer,Vadodara,Central Gujarat
+C1497,Small Business,Gandhinagar,North Gujarat
+C1498,Small Business,Anand,Central Gujarat
+C1499,Small Business,Jamnagar,Saurashtra
+C1500,Consumer,Surat,South Gujarat
+C1501,Consumer,Navsari,South Gujarat
+C1502,Consumer,Vadodara,Central Gujarat
+C1503,Corporate,Rajkot,Saurashtra
+C1504,Consumer,Surat,South Gujarat
+C1505,Consumer,Vadodara,Central Gujarat
+C1506,Consumer,Surat,South Gujarat
+C1507,Small Business,Ahmedabad,North Gujarat
+C1508,Small Business,Ahmedabad,North Gujarat
+C1509,Consumer,Jamnagar,Saurashtra
+C1510,Small Business,Navsari,South Gujarat
+C1511,Consumer,Navsari,South Gujarat
+C1512,Small Business,Ahmedabad,North Gujarat
+C1513,Consumer,Ahmedabad,North Gujarat
+C1514,Consumer,Ahmedabad,North Gujarat
+C1515,Consumer,Surat,South Gujarat
+C1516,Consumer,Ahmedabad,North Gujarat
+C1517,Consumer,Ahmedabad,North Gujarat
+C1518,Corporate,Jamnagar,Saurashtra
+C1519,Small Business,Jamnagar,Saurashtra
+C1520,Consumer,Vadodara,Central Gujarat
+C1521,Consumer,Vadodara,Central Gujarat
+C1522,Consumer,Surat,South Gujarat
+C1523,Small Business,Jamnagar,Saurashtra
+C1524,Consumer,Vadodara,Central Gujarat
+C1525,Consumer,Ahmedabad,North Gujarat
+C1526,Consumer,Surat,South Gujarat
+C1527,Consumer,Navsari,South Gujarat
+C1528,Consumer,Surat,South Gujarat
+C1529,Small Business,Navsari,South Gujarat
+C1530,Consumer,Surat,South Gujarat
+C1531,Consumer,Surat,South Gujarat
+C1532,Consumer,Rajkot,Saurashtra
+C1533,Small Business,Gandhinagar,North Gujarat
+C1534,Consumer,Gandhinagar,North Gujarat
+C1535,Consumer,Jamnagar,Saurashtra
+C1536,Corporate,Ahmedabad,North Gujarat
+C1537,Consumer,Surat,South Gujarat
+C1538,Consumer,Vadodara,Central Gujarat
+C1539,Small Business,Ahmedabad,North Gujarat
+C1540,Consumer,Ahmedabad,North Gujarat
+C1541,Small Business,Surat,South Gujarat
+C1542,Consumer,Ahmedabad,North Gujarat
+C1543,Consumer,Surat,South Gujarat
+C1544,Consumer,Anand,Central Gujarat
+C1545,Consumer,Rajkot,Saurashtra
+C1546,Consumer,Rajkot,Saurashtra
+C1547,Consumer,Rajkot,Saurashtra
+C1548,Consumer,Ahmedabad,North Gujarat
+C1549,Consumer,Gandhinagar,North Gujarat
+C1550,Corporate,Vadodara,Central Gujarat
+C1551,Corporate,Surat,South Gujarat
+C1552,Corporate,Ahmedabad,North Gujarat
+C1553,Corporate,Surat,South Gujarat
+C1554,Consumer,Rajkot,Saurashtra
+C1555,Small Business,Surat,South Gujarat
+C1556,Small Business,Gandhinagar,North Gujarat
+C1557,Corporate,Surat,South Gujarat
+C1558,Small Business,Surat,South Gujarat
+C1559,Small Business,Ahmedabad,North Gujarat
+C1560,Consumer,Rajkot,Saurashtra
+C1561,Small Business,Vadodara,Central Gujarat
+C1562,Consumer,Navsari,South Gujarat
+C1563,Consumer,Surat,South Gujarat
+C1564,Consumer,Gandhinagar,North Gujarat
+C1565,Small Business,Gandhinagar,North Gujarat
+C1566,Consumer,Rajkot,Saurashtra
+C1567,Consumer,Rajkot,Saurashtra
+C1568,Consumer,Surat,South Gujarat
+C1569,Corporate,Vadodara,Central Gujarat
+C1570,Corporate,Surat,South Gujarat
+C1571,Small Business,Vadodara,Central Gujarat
+C1572,Consumer,Vadodara,Central Gujarat
+C1573,Consumer,Ahmedabad,North Gujarat
+C1574,Consumer,Vadodara,Central Gujarat
+C1575,Small Business,Gandhinagar,North Gujarat
+C1576,Corporate,Ahmedabad,North Gujarat
+C1577,Corporate,Navsari,South Gujarat
+C1578,Corporate,Ahmedabad,North Gujarat
+C1579,Small Business,Rajkot,Saurashtra
+C1580,Small Business,Jamnagar,Saurashtra
+C1581,Corporate,Gandhinagar,North Gujarat
+C1582,Consumer,Surat,South Gujarat
+C1583,Consumer,Gandhinagar,North Gujarat
+C1584,Consumer,Ahmedabad,North Gujarat
+C1585,Consumer,Ahmedabad,North Gujarat
+C1586,Consumer,Rajkot,Saurashtra
+C1587,Consumer,Surat,South Gujarat
+C1588,Consumer,Ahmedabad,North Gujarat
+C1589,Consumer,Surat,South Gujarat
+C1590,Consumer,Rajkot,Saurashtra
+C1591,Consumer,Navsari,South Gujarat
+C1592,Small Business,Rajkot,Saurashtra
+C1593,Small Business,Surat,South Gujarat
+C1594,Consumer,Gandhinagar,North Gujarat
+C1595,Consumer,Rajkot,Saurashtra
+C1596,Small Business,Rajkot,Saurashtra
+C1597,Small Business,Jamnagar,Saurashtra
+C1598,Consumer,Jamnagar,Saurashtra
+C1599,Corporate,Rajkot,Saurashtra
+C1600,Consumer,Ahmedabad,North Gujarat
+C1601,Small Business,Vadodara,Central Gujarat
+C1602,Consumer,Rajkot,Saurashtra
+C1603,Corporate,Surat,South Gujarat
+C1604,Consumer,Vadodara,Central Gujarat
+C1605,Corporate,Jamnagar,Saurashtra
+C1606,Small Business,Ahmedabad,North Gujarat
+C1607,Consumer,Gandhinagar,North Gujarat
+C1608,Consumer,Surat,South Gujarat
+C1609,Consumer,Surat,South Gujarat
+C1610,Consumer,Anand,Central Gujarat
+C1611,Corporate,Anand,Central Gujarat
+C1612,Consumer,Vadodara,Central Gujarat
+C1613,Consumer,Gandhinagar,North Gujarat
+C1614,Corporate,Rajkot,Saurashtra
+C1615,Consumer,Vadodara,Central Gujarat
+C1616,Corporate,Vadodara,Central Gujarat
+C1617,Corporate,Vadodara,Central Gujarat
+C1618,Small Business,Anand,Central Gujarat
+C1619,Consumer,Surat,South Gujarat
+C1620,Small Business,Ahmedabad,North Gujarat
+C1621,Consumer,Vadodara,Central Gujarat
+C1622,Corporate,Anand,Central Gujarat
+C1623,Small Business,Rajkot,Saurashtra
+C1624,Consumer,Surat,South Gujarat
+C1625,Consumer,Rajkot,Saurashtra
+C1626,Corporate,Rajkot,Saurashtra
+C1627,Small Business,Navsari,South Gujarat
+C1628,Consumer,Surat,South Gujarat
+C1629,Consumer,Ahmedabad,North Gujarat
+C1630,Consumer,Rajkot,Saurashtra
+C1631,Corporate,Ahmedabad,North Gujarat
+C1632,Consumer,Vadodara,Central Gujarat
+C1633,Consumer,Surat,South Gujarat
+C1634,Consumer,Gandhinagar,North Gujarat
+C1635,Corporate,Surat,South Gujarat
+C1636,Consumer,Surat,South Gujarat
+C1637,Consumer,Surat,South Gujarat
+C1638,Consumer,Navsari,South Gujarat
+C1639,Consumer,Ahmedabad,North Gujarat
+C1640,Consumer,Surat,South Gujarat

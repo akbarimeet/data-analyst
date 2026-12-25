@@ -1,0 +1,21 @@
+product_id,product,category,list_price
+P01,Laptop,Electronics,42000
+P02,Smartphone,Electronics,17500
+P03,Headphones,Electronics,2200
+P04,Laptop Bag,Electronics,1400
+P05,Printer,Electronics,11500
+P06,Office Chair,Furniture,6800
+P07,Study Table,Furniture,9500
+P08,Bookshelf,Furniture,5600
+P09,Sofa Set,Furniture,24000
+P10,Mattress,Furniture,8800
+P11,Mixer Grinder,Home & Kitchen,3600
+P12,Pressure Cooker,Home & Kitchen,2100
+P13,Water Purifier,Home & Kitchen,9800
+P14,Bedsheet Set,Home & Kitchen,1200
+P15,Dinner Set,Home & Kitchen,2600
+P16,Kurta,Fashion,950
+P17,Saree,Fashion,2800
+P18,Jeans,Fashion,1500
+P19,Sports Shoes,Fashion,2300
+P20,Jacket,Fashion,2600
